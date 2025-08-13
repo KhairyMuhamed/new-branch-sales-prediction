@@ -54,10 +54,6 @@ Enhanced strategic planning for retail expansion
 🛠 Tech Stack
 Languages: Python (pandas, NumPy, scikit-learn)
 
-Database: SQL Server
-
-Visualization: Power BI
-
 Model: Lasso Regression
 
 Version Control: Git/GitHub
